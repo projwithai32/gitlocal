@@ -1,0 +1,30 @@
+this is about git commands
+
+first need to intilize the git
+git init
+
+then need to attach local git to remote git hub
+git remote add origin "http"
+
+then add the files to staged area
+git add .
+
+then we need to commit them
+git commit -m "message about commiting"
+
+then we need to push
+git push origin main
+
+
+
+
+
+
+
+
+
+
+
+
+
+
